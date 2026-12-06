@@ -12,7 +12,7 @@
 
 ## Finding the release
 
-The app reads the latest release of `Spruhantom/tom-os-hyperland1` from the GitHub API (falling back to the built-in version, 26.10, if the API can't be reached), then fetches `download/tomos-VERSION-amd64.iso.sha256` and `download/parts.sha256`. The ISO is stored as parts because of GitHub's file-size limit; they're downloaded from `media.githubusercontent.com`.
+The app reads the latest release tag of `Spruhantom/tom-os-hyperland1` from the GitHub API (falling back to the built-in version, 26.10, if the API can't be reached). The current Tom OS 26.10 LFS payload is on the `feature/tomos-android-sip-client` branch, not `main`; the downloader therefore defaults `TOMOS_TUI_BRANCH` to that branch and fetches `download/tomos-VERSION-amd64.iso.sha256` plus `download/parts.sha256` there. The ISO parts are Git LFS objects and are downloaded through `media.githubusercontent.com`. Set `TOMOS_TUI_BRANCH` to change the payload branch without changing the release-tag lookup.
 
 ## Downloading
 
