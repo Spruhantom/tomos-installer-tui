@@ -11,7 +11,7 @@
 
 $ErrorActionPreference = 'Stop'
 $TUI_VERSION = '1.0.0'
-$OWNER = 'Spruhantom'; $REPO = 'tom-os-hyperland1'; $BRANCH = 'main'
+$OWNER = 'Spruhantom'; $REPO = 'tom-os-hyperland1'; $BRANCH = if ($env:TOMOS_TUI_BRANCH) { $env:TOMOS_TUI_BRANCH } else { 'feature/tomos-android-sip-client' }
 $DEFAULT_TOMOS_VERSION = '26.10'
 $BaseOverride = $env:TOMOS_TUI_BASE_URL
 if ($BaseOverride) { $RAW_BASE = "$BaseOverride/download"; $LFS_BASE = "$BaseOverride/download" }
