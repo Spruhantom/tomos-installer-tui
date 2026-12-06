@@ -37,7 +37,7 @@ The installer also adds a **Tom OS Installer** entry to your app menu (Linux) or
 
 ## Features
 
-- **Downloads the latest Tom OS release** from [tom-os-hyperland1](https://github.com/Spruhantom/tom-os-hyperland1), in parts, with **resume** if the connection drops. Every part and the joined ISO are checked against the published SHA-256.
+- **Downloads the latest Tom OS release** from [tom-os-hyperland1](https://github.com/Spruhantom/tom-os-hyperland1). The current 26.10 ISO parts are read from the `feature/tomos-android-sip-client` Git LFS branch, with **resume** if the connection drops. Every part and the joined ISO are checked against the published SHA-256.
 - **Reuses** an ISO that's already downloaded and verified, so a second stick is quick.
 - **Lists USB drives** with name, size and mount points. Press `a` to see every disk; internal disks are shown but can't be chosen.
 - **Burns** the image with a live progress bar, speed and time left. It unmounts the stick first.
@@ -97,6 +97,7 @@ Environment variables:
 | `TOMOS_TUI_DIR` | Where downloads are kept |
 | `TOMOS_TUI_ALLOW_DEVICE` | Extra device(s) to allow, e.g. an internal SD card reader that isn't reported as removable (`/dev/mmcblk0`, `/dev/disk5`, or a Windows disk number) |
 | `TOMOS_TUI_VERSION` | Pick a specific release instead of the latest |
+| `TOMOS_TUI_BRANCH` | Override the ISO/checksum branch (default: `feature/tomos-android-sip-client`) |
 | `NO_COLOR` | Turn off colours (Linux/macOS) |
 
 ## Safety
